@@ -1,5 +1,5 @@
 
-  <img src="assets/MS2Lens_Logo.svg" alt="MS2Lens Logo" width="380" />
+  <img src="MS2Lens_Logo.svg" alt="MS2Lens Logo" width="380" />
 </p>
 
 <h3 align="center">Diagnostic MS/MS Fragment &amp; Neutral Loss Analyzer</h3>
