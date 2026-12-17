@@ -1,0 +1,52 @@
+<svg viewBox="60 60 3740 1075" width="3740" height="1075" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" role="img" aria-label="MS2Lens Logo" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;">
+    <g transform="matrix(1,0,0,1,-11159,-1951.46)">
+        <g transform="matrix(1,0,0,1,-360.183,-312.428)">
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <circle cx="258" cy="160" r="55" style="fill:url(#ms2lens_logo_grad);"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <path d="M226,188L226,173" style="fill:none;fill-rule:nonzero;stroke:rgb(203,213,225);stroke-width:4px;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <path d="M259,188L259,169" style="fill:none;fill-rule:nonzero;stroke:rgb(203,213,225);stroke-width:4px;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <path d="M291,188L291,175" style="fill:none;fill-rule:nonzero;stroke:rgb(203,213,225);stroke-width:4px;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1770.07)">
+                <path d="M240,188L240,142" style="fill:none;fill-rule:nonzero;stroke:rgb(14,159,155);stroke-width:6.5px;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.03032,10426.9,1811.37)">
+                <path d="M279,188L279,132" style="fill:none;fill-rule:nonzero;stroke:rgb(229,148,10);stroke-width:6.5px;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <path d="M216,188L300,188" style="fill:none;fill-rule:nonzero;stroke:rgb(148,163,184);stroke-width:4px;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <path d="M245,132L273,132" style="fill:none;fill-rule:nonzero;stroke:rgb(229,148,10);stroke-width:2.4px;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <path d="M249,128L243,132L249,136" style="fill:none;fill-rule:nonzero;stroke:rgb(229,148,10);stroke-width:2.2px;stroke-linejoin:round;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <path d="M269,128L275,132L269,136" style="fill:none;fill-rule:nonzero;stroke:rgb(229,148,10);stroke-width:2.2px;stroke-linejoin:round;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <circle cx="258" cy="160" r="53.5" style="fill:none;stroke:rgb(220,234,241);stroke-width:3.5px;stroke-linecap:butt;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <circle cx="258" cy="160" r="60" style="fill:none;stroke:rgb(15,41,66);stroke-width:11px;stroke-linecap:butt;"/>
+            </g>
+            <g transform="matrix(6.25,0,0,6.25,10423.4,1780.62)">
+                <path d="M302,204L342,244" style="fill:none;fill-rule:nonzero;stroke:rgb(15,41,66);stroke-width:14.5px;"/>
+            </g>
+            <g transform="matrix(8.75,0,0,8.75,12539.2,3034.4)">
+                <text x="0px" y="0px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:72px;fill:rgb(15,41,66);">M<tspan x="59.257px 106.56px " y="0px 0px ">S2</tspan></text>
+                <text x="145.883px" y="0px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:72px;fill:rgb(14,159,155);">L<tspan x="185.206px 224.529px 263.852px " y="0px 0px 0px ">ens</tspan></text>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="ms2lens_logo_grad" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(110,110,-110,110,203,105)"><stop offset="0" style="stop-color:rgb(242,250,252);stop-opacity:0.95"/><stop offset="0.5" style="stop-color:white;stop-opacity:0.98"/><stop offset="1" style="stop-color:rgb(231,244,248);stop-opacity:0.9"/></linearGradient>
+    </defs>
+</svg>

@@ -1,0 +1,4 @@
+Precursor ion,MS/MS fragments,Fragment Intensities,Other
+225.0659,179.0604 207.0553 225.0659,14200 68500 100000,PCA (example with intensities)
+241.0608,195.0553 223.0502 241.0608,19500 82000 100000,2-OH-PCA (example with intensities)
+257.0557,195.0553 211.0502 239.0451 257.0557,,"3,4-diOH-PCA (example without intensities)"
