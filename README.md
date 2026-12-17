@@ -45,8 +45,8 @@ All processing runs **100% locally in your browser** — no installation, no bac
 
 Two example files are provided under [`examples/`](examples/):
 
-1. **[`examples/<PUBLICATION_DATASET>.mgf`](examples/)** — MS/MS dataset from the accompanying publication *(place your publication `.mgf` file in `examples/` and replace `<PUBLICATION_DATASET>.mgf` with its filename)*.
-2. **[`examples/MS2Lens_Blueprint.csv`](examples/MS2Lens_Blueprint.csv)** — Ready-to-edit CSV template for entering your own MS/MS spectra manually, containing four columns:
+1. **[`20251110_Pigment_POS_noise3_iimn_gnps.mgf`](examples/)** — MS/MS dataset from the accompanying publication 
+2. **[`MS2Lens_Blueprint.csv`](examples/MS2Lens_Blueprint.csv)** — Ready-to-edit CSV template for entering your own MS/MS spectra manually, containing four columns:
 
 | Column | Required? | Example Entry |
 | :--- | :---: | :--- |
