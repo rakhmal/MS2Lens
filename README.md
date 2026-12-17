@@ -43,10 +43,10 @@ All processing runs **100% locally in your browser** — no installation, no bac
 
 ## Example Files & Short Walkthrough
 
-Two example files are provided under [`examples/`](examples/):
+Two example files are provided:
 
-1. **[`20251110_Pigment_POS_noise3_iimn_gnps.mgf`](examples/)** — MS/MS dataset from the accompanying publication 
-2. **[`MS2Lens_Blueprint.csv`](examples/MS2Lens_Blueprint.csv)** — Ready-to-edit CSV template for entering your own MS/MS spectra manually, containing four columns:
+1. **[`20251110_Pigment_POS_noise3_iimn_gnps.mgf`])** — MS/MS dataset from the accompanying publication 
+2. **[`MS2Lens_Blueprint.csv`]** — Ready-to-edit CSV template for entering your own MS/MS spectra manually, containing four columns:
 
 | Column | Required? | Example Entry |
 | :--- | :---: | :--- |
@@ -56,7 +56,7 @@ Two example files are provided under [`examples/`](examples/):
 | `Other` | Optional (filterable metadata) | `PCA (example with intensities)` |
 
 ### Short Walkthrough
-1. Open `MS2LensV1.html` and drag-and-drop `examples/<PUBLICATION_DATASET>.mgf` (or `examples/MS2Lens_Blueprint.csv`) into **Data Sources**, then click **Import Mapped Data**.
+1. Open `MS2LensV1.html` and drag-and-drop `20251110_Pigment_POS_noise3_iimn_gnps.mgf` (or `MS2Lens_Blueprint.csv`) into **Data Sources**, then click **Import Mapped Data**.
 2. Select **Show All Loaded Spectra**, check features of interest, and click **Add Selected to Workspace**.
 3. In **Workspace**, set tolerance to **`0.005 Da`** (or **`10 ppm`**) and click **Compare Neutral Losses** to see shared neutral losses with horizontal arrows directly on each MS/MS spectrum.
 4. Return to **Workspace**, check 2 features, and click **Export Mirror Plot (.SVG)** to save a vector mirror plot.
